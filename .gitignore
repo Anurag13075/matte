@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+.agents/
+*.log
+.DS_Store
+Thumbs.db
+launch-film/out/shot-*.png
+launch-film/out/ticks.wav

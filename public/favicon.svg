@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .outer { fill: #141416; }
+    .inner { fill: #f7f7f8; }
+    @media (prefers-color-scheme: dark) {
+      .outer { fill: #f7f7f8; }
+      .inner { fill: #09090a; }
+    }
+  </style>
+  <rect class="outer" x="4" y="4" width="56" height="56" rx="14" />
+  <rect class="inner" x="21" y="21" width="22" height="22" rx="5" />
+</svg>

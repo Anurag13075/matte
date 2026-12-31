@@ -1,0 +1,59 @@
+{
+  "name": "Matte Archive",
+  "mark": { "file": "mark.svg", "scale": 1.02 },
+  "colors": {
+    "main": "#2563eb",
+    "dark": "#09090a",
+    "light": "#f7f7f8",
+    "accents": ["#d48d3a", "#0d3982", "#b85e43"]
+  },
+  "url": "matte.archive",
+  "tagline": ["curated light for", "every screen."],
+  "lines": [
+    "1,612 wallpapers. zero ads.",
+    "exact pixels. 4 ratios.",
+    "20 engines. 20 harmonies.",
+    "no upscaling. no watermarks."
+  ],
+  "ask": "obsidian bloom 4k",
+  "words": [
+    "nature",
+    "space",
+    "architecture",
+    "abstract",
+    "amoled",
+    "ultrawide",
+    "minimal",
+    "native 4k"
+  ],
+  "list": [
+    ["Obsidian Bloom", "AMOLED Master · 1672×941"],
+    ["Salt Cathedral", "Dream Atlas · 1672×941"],
+    ["Spectral Paper", "Chromatic · 1672×941"],
+    ["Tide of Ink", "Natural Forms · 941×1672"],
+    ["Celadon Arch", "21:9 Native · 3440×1440"]
+  ],
+  "world": [
+    { "name": "obsidian", "file": "art/obsidian-bloom.png", "kind": "scene", "print": "raw" },
+    { "name": "cathedral", "file": "art/salt-cathedral.png", "kind": "scene", "print": "raw" },
+    { "name": "spectral", "file": "art/spectral-paper.png", "kind": "scene", "print": "raw" },
+    { "name": "moonpost", "file": "art/moon-post-office.png", "kind": "scene", "print": "raw" },
+    { "name": "inktide", "file": "art/tide-of-ink.png", "kind": "scene", "print": "raw" },
+    { "name": "starflower", "file": "art/starflower-nebula.jpg", "kind": "scene", "print": "raw" },
+    { "name": "sanctuary", "file": "art/moon-sanctuary.jpg", "kind": "scene", "print": "raw" },
+    { "name": "chimes", "file": "art/brass-chimes.jpg", "kind": "scene", "print": "raw" }
+  ],
+  "dials": { "loud": 0.48, "play": 0.24, "clean": 0.9, "hand": 0.18 },
+  "avoid": ["knit", "month", "envelope", "stamp", "bars", "chat", "phone-list"],
+  "format": "wide",
+  "seconds": 14,
+  "look": "broadsheet",
+  "fix": {
+    "stance": "house",
+    "shape": "soft",
+    "rhythm": "bursts",
+    "tick": "shutter",
+    "ending": "end-type",
+    "endGround": "#09090a"
+  }
+}

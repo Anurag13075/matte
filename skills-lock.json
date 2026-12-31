@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "launch-video": {
+      "commit": "5c9de60baca51136548053dd3eb51c107647adef",
+      "computedHash": "126d94c136d67b089d89ccccb61b0c2c44916ef4ddcac6f84f3c6dc75ba4905b",
+      "skillPath": "skills/launch-video/SKILL.md",
+      "source": "SiddDevZ/launch-video-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="gallery-light"] {
+  --mt-bg: #f7f7f8;
+  --mt-bg-glass: rgba(247, 247, 248, 0.88);
+  --mt-bg-fade: linear-gradient(to top, rgba(247, 247, 248, 0.92), rgba(247, 247, 248, 0));
+  --mt-surface: #ffffff;
+  --mt-surface-muted: #efefef;
+  --mt-surface-elevated: #ececee;
+  --mt-ink: #141416;
+  --mt-ink-soft: #595960;
+  --mt-ink-muted: #8a8a92;
+  --mt-line: rgba(20, 20, 22, 0.08);
+  --mt-line-strong: rgba(20, 20, 22, 0.2);
+  --mt-tile-ring: rgba(20, 20, 22, 0.06);
+  --mt-accent: #141416;
+  --mt-primary-btn: #2563eb;
+  --mt-primary-ink: #ffffff;
+  --mt-ok: #15803d;
+  --mt-warn: #b45309;
+  color-scheme: light;
+}
+
+[data-theme="obsidian"] {
+  --mt-bg: #09090a;
+  --mt-bg-glass: rgba(9, 9, 10, 0.84);
+  --mt-bg-fade: linear-gradient(to top, rgba(9, 9, 10, 0.92), rgba(9, 9, 10, 0));
+  --mt-surface: #131316;
+  --mt-surface-muted: #1b1b1f;
+  --mt-surface-elevated: #222228;
+  --mt-ink: #f5f3ee;
+  --mt-ink-soft: #a4a29c;
+  --mt-ink-muted: #6f6e6a;
+  --mt-line: rgba(255, 255, 255, 0.08);
+  --mt-line-strong: rgba(255, 255, 255, 0.22);
+  --mt-tile-ring: rgba(255, 255, 255, 0.07);
+  --mt-accent: #f5f3ee;
+  --mt-primary-btn: #f5f3ee;
+  --mt-primary-ink: #09090a;
+  --mt-ok: #4ade80;
+  --mt-warn: #fbbf24;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: var(--mt-bg);
+  color: var(--mt-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-exhibit {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-spec {
+  font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp custom hairline slider */
+.mt-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  border-radius: 99px;
+  background: var(--mt-line-strong);
+  outline: none;
+  cursor: pointer;
+}
+.mt-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: var(--mt-ink);
+  cursor: grab;
+}
+
+/* Hide scrollbar on single-line pill strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--mt-line-strong);
+  border-radius: 99px;
+}
+
+@keyframes mtFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.mt-tile {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--mt-tile-ring);
+  background: var(--mt-surface);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+
+.mt-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="obsidian"] .mt-tile:hover {
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.52);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

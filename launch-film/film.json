@@ -1,0 +1,418 @@
+{
+  "seed": 9042,
+  "look": "broadsheet",
+  "W": 1920,
+  "H": 1080,
+  "frames": 422,
+  "hand": {
+    "stance": "house",
+    "shape": "soft",
+    "glyphs": "slash",
+    "rhythm": "bursts",
+    "ending": "end-type",
+    "tick": "shutter",
+    "prints": [
+      "halftone",
+      "lines"
+    ]
+  },
+  "palette": {
+    "main": "#2563eb",
+    "dark": "#09090a",
+    "light": "#f7f7f8",
+    "all": [
+      "#2563eb",
+      "#d48d3a",
+      "#0d3982",
+      "#b85e43",
+      "#96b9fd",
+      "#f7f7f8"
+    ],
+    "colours": [
+      "#2563eb",
+      "#d48d3a",
+      "#0d3982",
+      "#b85e43",
+      "#96b9fd"
+    ]
+  },
+  "shots": [
+    {
+      "scene": "record",
+      "from": 0,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 10724,
+      "pick": 35
+    },
+    {
+      "scene": "thing",
+      "from": 4,
+      "len": 3,
+      "hex": "#b85e43",
+      "seed": 807,
+      "pick": 29
+    },
+    {
+      "scene": "name",
+      "from": 7,
+      "len": 3,
+      "hex": "#d48d3a",
+      "seed": 91119,
+      "pick": 13
+    },
+    {
+      "scene": "glyph-fade",
+      "from": 10,
+      "len": 3,
+      "hex": "#96b9fd",
+      "seed": 181,
+      "pick": 5
+    },
+    {
+      "scene": "polaroid",
+      "from": 13,
+      "len": 4,
+      "hex": "#d48d3a",
+      "seed": 10429,
+      "pick": 6
+    },
+    {
+      "scene": "giant",
+      "from": 17,
+      "len": 4,
+      "hex": "#0d3982",
+      "seed": 34374,
+      "pick": 29
+    },
+    {
+      "scene": "contours",
+      "from": 21,
+      "len": 3,
+      "hex": "#b85e43",
+      "seed": 98400,
+      "pick": 4
+    },
+    {
+      "scene": "initials",
+      "from": 24,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 20733,
+      "pick": 11
+    },
+    {
+      "scene": "dots-mark",
+      "from": 28,
+      "len": 4,
+      "hex": "#09090a",
+      "seed": 18497,
+      "pick": 43
+    },
+    {
+      "scene": "keys",
+      "from": 32,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 85390,
+      "pick": 6
+    },
+    {
+      "scene": "glyph-wave",
+      "from": 36,
+      "len": 3,
+      "hex": "#b85e43",
+      "seed": 9001,
+      "pick": 3
+    },
+    {
+      "scene": "halo-ball",
+      "from": 39,
+      "len": 3,
+      "hex": "#d48d3a",
+      "seed": 98588,
+      "pick": 26
+    },
+    {
+      "scene": "word",
+      "from": 42,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 9650,
+      "pick": 38
+    },
+    {
+      "scene": "rings",
+      "from": 46,
+      "len": 4,
+      "hex": "#96b9fd",
+      "seed": 25907,
+      "pick": 42
+    },
+    {
+      "scene": "contact-strip",
+      "from": 50,
+      "len": 11,
+      "hex": "#09090a",
+      "seed": 31321,
+      "pick": 34
+    },
+    {
+      "scene": "gallery-wall",
+      "from": 61,
+      "len": 12,
+      "hex": "#f7f7f8",
+      "seed": 84104,
+      "pick": 13
+    },
+    {
+      "scene": "phone-lock",
+      "from": 73,
+      "len": 12,
+      "hex": "#09090a",
+      "seed": 26675,
+      "pick": 23
+    },
+    {
+      "scene": "dither-sweep",
+      "from": 85,
+      "len": 12,
+      "hex": "#d48d3a",
+      "seed": 69878,
+      "pick": 47
+    },
+    {
+      "scene": "swatch-fan",
+      "from": 97,
+      "len": 12,
+      "hex": "#09090a",
+      "seed": 69748,
+      "pick": 48
+    },
+    {
+      "scene": "word",
+      "from": 109,
+      "len": 5,
+      "hex": "#b85e43",
+      "seed": 7530,
+      "pick": 39
+    },
+    {
+      "scene": "word",
+      "from": 114,
+      "len": 4,
+      "hex": "#09090a",
+      "seed": 99407,
+      "pick": 40
+    },
+    {
+      "scene": "pin",
+      "from": 118,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 21279,
+      "pick": 46
+    },
+    {
+      "scene": "dither-clouds",
+      "from": 122,
+      "len": 4,
+      "hex": "#0d3982",
+      "seed": 79502,
+      "pick": 8
+    },
+    {
+      "scene": "card",
+      "from": 126,
+      "len": 4,
+      "hex": "#96b9fd",
+      "seed": 14873,
+      "pick": 15
+    },
+    {
+      "scene": "rays",
+      "from": 130,
+      "len": 5,
+      "hex": "#f7f7f8",
+      "seed": 55310,
+      "pick": 24
+    },
+    {
+      "scene": "round-text",
+      "from": 135,
+      "len": 5,
+      "hex": "#b85e43",
+      "seed": 25501,
+      "pick": 24
+    },
+    {
+      "scene": "scatter",
+      "from": 140,
+      "len": 4,
+      "hex": "#2563eb",
+      "seed": 66923,
+      "pick": 19
+    },
+    {
+      "scene": "cut-paper",
+      "from": 144,
+      "len": 4,
+      "hex": "#09090a",
+      "seed": 52119,
+      "pick": 41
+    },
+    {
+      "scene": "url",
+      "from": 148,
+      "len": 5,
+      "hex": "#2563eb",
+      "seed": 43130,
+      "pick": 36
+    },
+    {
+      "scene": "wall",
+      "from": 153,
+      "len": 4,
+      "hex": "#f7f7f8",
+      "seed": 71190,
+      "pick": 45
+    },
+    {
+      "scene": "window",
+      "from": 157,
+      "len": 7,
+      "hex": "#96b9fd",
+      "seed": 43961,
+      "pick": 49
+    },
+    {
+      "scene": "view",
+      "from": 164,
+      "len": 8,
+      "hex": "#2563eb",
+      "seed": 32311,
+      "pick": 4
+    },
+    {
+      "scene": "landscape",
+      "from": 172,
+      "len": 9,
+      "hex": "#0d3982",
+      "seed": 2951,
+      "pick": 48
+    },
+    {
+      "scene": "departures",
+      "from": 181,
+      "len": 9,
+      "hex": "#09090a",
+      "seed": 85951,
+      "pick": 43
+    },
+    {
+      "scene": "glyph-view",
+      "from": 190,
+      "len": 10,
+      "hex": "#09090a",
+      "seed": 23299,
+      "pick": 31
+    },
+    {
+      "scene": "rows",
+      "from": 200,
+      "len": 11,
+      "hex": "#b85e43",
+      "seed": 96685,
+      "pick": 27
+    },
+    {
+      "scene": "tagline",
+      "from": 211,
+      "len": 11,
+      "hex": "#2563eb",
+      "seed": 83296,
+      "pick": 49
+    },
+    {
+      "scene": "field",
+      "from": 222,
+      "len": 13,
+      "hex": "#0d3982",
+      "seed": 37493,
+      "pick": 46
+    },
+    {
+      "scene": "aspect-frames",
+      "from": 235,
+      "len": 14,
+      "hex": "#f7f7f8",
+      "seed": 12468,
+      "pick": 28
+    },
+    {
+      "scene": "lines",
+      "from": 249,
+      "len": 14,
+      "hex": "#0d3982",
+      "seed": 15715,
+      "pick": 23
+    },
+    {
+      "scene": "front-page",
+      "from": 263,
+      "len": 16,
+      "hex": "#b85e43",
+      "seed": 89419,
+      "pick": 12
+    },
+    {
+      "scene": "landscape",
+      "from": 279,
+      "len": 15,
+      "hex": "#d48d3a",
+      "seed": 60756,
+      "pick": 3
+    },
+    {
+      "scene": "manifesto",
+      "from": 294,
+      "len": 24,
+      "hex": "#f7f7f8",
+      "seed": 60944,
+      "pick": 35,
+      "ground": "light",
+      "mark": "dark"
+    },
+    {
+      "scene": "engines-wall",
+      "from": 318,
+      "len": 22,
+      "hex": "#2563eb",
+      "seed": 91345,
+      "pick": 43,
+      "ground": "main",
+      "mark": "light"
+    },
+    {
+      "scene": "app-reveal",
+      "from": 340,
+      "len": 52,
+      "hex": "#09090a",
+      "seed": 64950,
+      "pick": 42,
+      "ground": "dark",
+      "mark": "dark"
+    },
+    {
+      "scene": "end-type",
+      "from": 392,
+      "len": 30,
+      "hex": "#09090a",
+      "seed": 27962,
+      "pick": 0,
+      "ground": "dark",
+      "mark": "light"
+    }
+  ],
+  "seconds": 14.07
+}
