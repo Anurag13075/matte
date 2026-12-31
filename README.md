@@ -25,11 +25,28 @@ PUBLIC_ORIGIN=https://yourdomain.com
 SESSION_SECRET=<random-32-byte-hex>
 ```
 
+## Deploy on Vercel (Magic-Link Auth + Download Tracking)
+
+This repo includes native Vercel Serverless Functions inside `api/` and `vercel.json` routing.
+
+In **Vercel → Project → Settings → Environment Variables**, add:
+
+| Variable | Required | Value |
+|---|---|---|
+| `RESEND_API_KEY` | Yes | Your Resend API key (`re_...`) for real magic-link emails |
+| `MATTE_FROM_EMAIL` | Recommended | Verified sender, e.g. `Matte Archive <auth@yourdomain.com>` (defaults to `onboarding@resend.dev` for testing your own email) |
+| `SESSION_SECRET` | Yes | Random 32+ character hex string for signing session & magic-link tokens |
+| `UPSTASH_REDIS_REST_URL` | Recommended | From Vercel Marketplace → Upstash Redis (free tier) for persistent users, downloads & cross-device sync |
+| `UPSTASH_REDIS_REST_TOKEN` | Recommended | Token paired with `UPSTASH_REDIS_REST_URL` |
+
+> **Important:** Without a verified domain on Resend, Resend's default `onboarding@resend.dev` sender can only deliver to your own Resend account email. Verify a domain in Resend to send magic links to any user.
+
 ## Verify
 
 ```bash
 npm run build
 npm run test:auth
+node scripts/verify-vercel-api.mjs
 ```
 
 ## Launch Film
